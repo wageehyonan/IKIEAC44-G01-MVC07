@@ -1,0 +1,30 @@
+﻿
+
+@{
+    ViewData["Title"] = "Update";
+}
+
+<h1>Update</h1>
+@using IKIEA.PL.ViewModels.EmployeeVms;
+@model EmployeeViewModel;
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<div class="row justify-content-center align-content-center mt-3">
+    <h1 class="col-8 my-4">Edit Employee</h1>
+    <form method="post" asp-controller="Employee" asp-action="Update" class="row col-8" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly"></div>
+       <input type="hidden" asp-for="@Model.ImageName" />
+        <partial name="PartialViewa\CreateUpdateEmpPartialView" model="@Model" />
+        <div class="mt-4 m-auto">
+            <input class="btn btn-success" type="submit" value="Save" />
+            <a asp-controller="Employee" asp-action="Index" class="btn btn-outline-dark">Back to list</a>
+        </div>
+    </form>
+</div>
+@section validationSection
+{
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+}

@@ -1,0 +1,13 @@
+﻿@model int;
+@*
+    For more information on enabling MVC for empty projects, visit http://go.microsoft.com/fwlink/?LinkID=397860
+*@
+<td>
+    <a class="btn btn-primary" asp-controller="Department" asp-route-Id="@Model" asp-action="Details"> Details  </a>
+</td>
+<td>
+    <a class="btn btn-warning" asp-controller="Department" asp-route-Id="@Model" asp-action="Update">Update</a>
+</td>
+<td>
+    <a class="btn btn-danger" asp-controller="Department" asp-route-Id="@Model" asp-action="Delete">Delete</a>
+</td>
